@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <None Include="..\..\.gitignore" />
+    <Filter Include="Config">
+      <UniqueIdentifier>{FA535FFB-25E1-3D20-B416-52F9BE21E06E}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Config\DefaultEditor.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEngine.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultGame.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultInput.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Nexus_GAS.uproject" />
+    <Filter Include="Source">
+      <UniqueIdentifier>{F31BBDD1-B3E8-3BCC-9652-680E16935819}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\Nexus_GAS.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\Source\Nexus_GASEditor.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <Filter Include="Source\Nexus_GAS">
+      <UniqueIdentifier>{5AD32181-B2E2-3CB9-9E9E-E89B89C3374A}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\Nexus_GAS\NexusCharacterBase.cpp">
+      <Filter>Source\Nexus_GAS</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Nexus_GAS\NexusCharacterBase.h">
+      <Filter>Source\Nexus_GAS</Filter>
+    </ClInclude>
+    <None Include="..\..\Source\Nexus_GAS\Nexus_GAS.Build.cs">
+      <Filter>Source\Nexus_GAS</Filter>
+    </None>
+    <ClCompile Include="..\..\Source\Nexus_GAS\Nexus_GAS.cpp">
+      <Filter>Source\Nexus_GAS</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Nexus_GAS\Nexus_GAS.h">
+      <Filter>Source\Nexus_GAS</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

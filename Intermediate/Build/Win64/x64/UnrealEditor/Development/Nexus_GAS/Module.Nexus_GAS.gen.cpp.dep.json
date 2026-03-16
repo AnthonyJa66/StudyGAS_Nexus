@@ -1,0 +1,26 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "e:\\epicfiles\\nexus\\nexus_gas\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\nexus_gas\\module.nexus_gas.gen.cpp",
+        "ProvidedModule": "",
+        "PCH": "e:\\epicfiles\\nexus\\nexus_gas\\intermediate\\build\\win64\\x64\\nexus_gaseditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.valexpapi.cpp20.inclorderunreal5_4.h.pch",
+        "Includes": [
+            "e:\\epicfiles\\nexus\\nexus_gas\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\nexus_gas\\definitions.nexus_gas.h",
+            "e:\\epicfiles\\nexus\\nexus_gas\\intermediate\\build\\win64\\unrealeditor\\inc\\nexus_gas\\uht\\nexuscharacterbase.gen.cpp",
+            "e:\\epicfiles\\nexus\\nexus_gas\\source\\nexus_gas\\nexuscharacterbase.h",
+            "e:\\epicfiles\\engine\\ue_5.7\\engine\\source\\runtime\\engine\\classes\\gameframework\\character.h",
+            "e:\\epicfiles\\engine\\ue_5.7\\engine\\source\\runtime\\engine\\classes\\gameframework\\charactermovementreplication.h",
+            "e:\\epicfiles\\engine\\ue_5.7\\engine\\source\\runtime\\net\\core\\public\\net\\core\\nettoken\\nettokenexportcontext.h",
+            "e:\\epicfiles\\engine\\ue_5.7\\engine\\source\\runtime\\net\\iris\\public\\iris\\serialization\\irisobjectreferencepackagemap.h",
+            "e:\\epicfiles\\engine\\ue_5.7\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\iriscore\\uht\\irisobjectreferencepackagemap.generated.h",
+            "e:\\epicfiles\\engine\\ue_5.7\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\charactermovementreplication.generated.h",
+            "e:\\epicfiles\\engine\\ue_5.7\\engine\\source\\runtime\\engine\\classes\\gameframework\\rootmotionsource.h",
+            "e:\\epicfiles\\engine\\ue_5.7\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\rootmotionsource.generated.h",
+            "e:\\epicfiles\\engine\\ue_5.7\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\character.generated.h",
+            "e:\\epicfiles\\nexus\\nexus_gas\\intermediate\\build\\win64\\unrealeditor\\inc\\nexus_gas\\uht\\nexuscharacterbase.generated.h",
+            "e:\\epicfiles\\nexus\\nexus_gas\\intermediate\\build\\win64\\unrealeditor\\inc\\nexus_gas\\uht\\nexus_gas.init.gen.cpp"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

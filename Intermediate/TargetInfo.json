@@ -1,0 +1,14 @@
+{
+	"Targets": [
+		{
+			"Name": "Nexus_GAS",
+			"Path": "..\\Source\\Nexus_GAS.Target.cs",
+			"Type": "Game"
+		},
+		{
+			"Name": "Nexus_GASEditor",
+			"Path": "..\\Source\\Nexus_GASEditor.Target.cs",
+			"Type": "Editor"
+		}
+	]
+}

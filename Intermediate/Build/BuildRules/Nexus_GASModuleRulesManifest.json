@@ -1,0 +1,8 @@
+{
+	"SourceFiles": [
+		"E:\\EpicFiles\\Nexus\\Nexus_GAS\\Source\\Nexus_GAS\\Nexus_GAS.Build.cs",
+		"E:\\EpicFiles\\Nexus\\Nexus_GAS\\Source\\Nexus_GAS.Target.cs",
+		"E:\\EpicFiles\\Nexus\\Nexus_GAS\\Source\\Nexus_GASEditor.Target.cs"
+	],
+	"EngineVersion": "5.7.4"
+}

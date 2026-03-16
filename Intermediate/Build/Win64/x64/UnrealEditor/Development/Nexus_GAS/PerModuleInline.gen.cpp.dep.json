@@ -1,0 +1,14 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "e:\\epicfiles\\nexus\\nexus_gas\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\nexus_gas\\permoduleinline.gen.cpp",
+        "ProvidedModule": "",
+        "PCH": "e:\\epicfiles\\nexus\\nexus_gas\\intermediate\\build\\win64\\x64\\nexus_gaseditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.valexpapi.cpp20.inclorderunreal5_4.h.pch",
+        "Includes": [
+            "e:\\epicfiles\\nexus\\nexus_gas\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\nexus_gas\\definitions.nexus_gas.h",
+            "e:\\epicfiles\\engine\\ue_5.7\\engine\\source\\runtime\\core\\public\\hal\\permoduleinline.inl"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

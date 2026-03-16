@@ -1,0 +1,15 @@
+/NOLOGO
+/errorReport:prompt
+/MACHINE:x64
+/SUBSYSTEM:WINDOWS
+/DEF
+/NAME:"UnrealEditor-Nexus_GAS.dll"
+/IGNORE:4221
+/NODEFAULTLIB
+"E:/EpicFiles/Nexus/Nexus_GAS/Intermediate/Build/Win64/x64/Nexus_GASEditor/Development/UnrealEd/SharedPCH.UnrealEd.Project.ValApi.ValExpApi.Cpp20.InclOrderUnreal5_4.h.obj"
+"E:/EpicFiles/Nexus/Nexus_GAS/Intermediate/Build/Win64/x64/UnrealEditor/Development/Nexus_GAS/Module.Nexus_GAS.gen.cpp.obj"
+"E:/EpicFiles/Nexus/Nexus_GAS/Intermediate/Build/Win64/x64/UnrealEditor/Development/Nexus_GAS/NexusCharacterBase.cpp.obj"
+"E:/EpicFiles/Nexus/Nexus_GAS/Intermediate/Build/Win64/x64/UnrealEditor/Development/Nexus_GAS/Nexus_GAS.cpp.obj"
+"E:/EpicFiles/Nexus/Nexus_GAS/Intermediate/Build/Win64/x64/UnrealEditor/Development/Nexus_GAS/PerModuleInline.gen.cpp.obj"
+"E:/EpicFiles/Nexus/Nexus_GAS/Intermediate/Build/Win64/x64/UnrealEditor/Development/Nexus_GAS/Default.rc2.res"
+/OUT:"E:/EpicFiles/Nexus/Nexus_GAS/Intermediate/Build/Win64/x64/UnrealEditor/Development/Nexus_GAS/UnrealEditor-Nexus_GAS.lib"

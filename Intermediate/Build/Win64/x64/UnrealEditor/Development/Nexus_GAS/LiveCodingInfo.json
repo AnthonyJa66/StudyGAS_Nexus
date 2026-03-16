@@ -1,9 +1,0 @@
-{
-	"RemapUnityFiles": 
-	{
-		"Module.Nexus_GAS.gen.cpp.obj": [
-			"NexusCharacterBase.gen.cpp.obj",
-			"Nexus_GAS.init.gen.cpp.obj"
-		]
-	}
-}

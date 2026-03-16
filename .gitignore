@@ -3,6 +3,7 @@
 .Intermediate
 .Saved
 .Build
+.idea
 
 *.exe
 *.dll
